@@ -1,0 +1,6 @@
+{
+  "name": "Smart Library Assistant",
+  "description": "An intelligent college library assistant using an MCP multi-agent architecture and Gemini API to search books, check availability, recommend alternatives, and reserve titles safely.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
